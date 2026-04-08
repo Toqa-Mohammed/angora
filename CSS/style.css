@@ -1,0 +1,416 @@
+.clear-fix {
+    clear: both;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f5f5f5;
+}
+
+
+
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+
+}
+
+.hero-content {
+    width: 50%;
+    float: left;
+    text-align: left;
+}
+
+.hero-images {
+    width: 30%;
+    float: right;
+    padding-right: 45px;
+}
+
+.hero-images img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    color: #0f172a;
+}
+
+.hero-content p {
+    color: #555;
+    margin-top: 20px;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn1 {
+    background: black;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    margin-right: 10px;
+}
+
+.btn2 {
+    background: white;
+    color: black;
+    padding: 12px 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* =======================================
+====================================== */
+
+.container .title {
+    font-size: 40px;
+    margin-top: 40px;
+}
+
+.paragraph {
+    color: gray;
+    width: 60%;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.benefit-cards {
+    margin-top: 40px;
+    float: left;
+
+}
+
+.card {
+    width: 250px;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+    float: left;
+
+
+}
+
+.card h2 {
+    margin-top: 15px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
+
+.card {
+    width: 260px;
+    padding: 30px;
+    border-radius: 10px;
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+
+.card1 {
+    background: #dbe6f2;
+}
+
+.card2 {
+    background: #d9f0e3;
+}
+
+.card3 {
+    background: #eadcf3;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    margin: auto;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.blue {
+    background: #2563eb;
+}
+
+.green {
+    background: #0f9d58;
+}
+
+.purple {
+    background: #a020f0;
+}
+
+
+.more-benefits {
+    margin-top: 70px;
+}
+
+.more-benefits .image {
+    width: 45%;
+    float: left;
+}
+
+.more-benefits img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.content {
+    width: 45%;
+    float: right;
+    text-align: left;
+}
+
+.content h1 {
+    font-size: 35px;
+}
+
+.line {
+    border-bottom: 1px solid #E8EAED;
+    padding-left: 15px;
+    margin-top: 20px;
+}
+
+/* =================== */
+
+.testimonials{
+    background: #e9eaec;
+    padding-block: 20px;
+    border-radius: 10px;
+}
+
+.title h2 {
+    font-size: 32px;
+    margin-top: 40px;
+}
+
+.title p {
+    color: gray;
+    margin-bottom: 40px;
+    font-size: large;
+    font-weight: bold;
+}
+
+
+.cards {
+    width: 100%;
+    overflow: hidden;
+}
+
+.card {
+    float: left;
+    width: 24%;
+    margin: 1.5%;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.title {
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.text {
+    color: #555;
+    font-size: larger;
+}
+
+/* ========================== */
+
+.stats {
+    width: 90%;
+    margin-top: 50px;
+    padding: 40px;
+    display: inline-block;
+    border-radius: 10px;
+
+}
+
+.stat {
+    float: left;
+    width: 24%;
+      background-color: #e9eaec;
+}
+
+.stat h2 {
+    font-size: 32px;
+    margin: 0;
+}
+
+.stat p {
+    color: gray;
+}
+
+/* ============================ */
+
+.form-group {
+    width: 700px;
+    background: white;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.row1 {
+    width: 100%;
+    overflow: hidden;
+}
+
+.input-group {
+    float: left;
+    width: 45%;
+    padding: 10px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.field {
+    margin-bottom: 20px;
+
+}
+
+.field.for {
+    margin-top: 10;
+    width: 100%;
+}
+
+.label {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+.button-box {
+    margin-top: 10px;
+}
+
+.button2 {
+    width: 100%;
+    padding: 14px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
+
+button:hover {
+    background: #222;
+}
+
+.terms {
+    margin-top: 15px;
+    font-size: 12px;
+    text-align: center;
+    color: #777;
+}
+
+/* =============================== */
+
+
+.footer {
+    margin: auto;
+    background: #0b1d33;
+    color: #cbd5e1;
+    padding: 60px;
+}
+
+.col {
+    float: left;
+    width: 33.3%;
+
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+
+.about p {
+    width: 80%;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.social a,
+.col a,
+.right a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.links ul {
+    padding: 0;
+    list-style: none;
+}
+
+.links li {
+    margin-bottom: 10px;
+}
+
+.social a {
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 10px;
+}
+
+hr {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #2b3a55;
+}
+
+.bottom .left {
+    float: left;
+}
+
+.bottom .right {
+    float: right;
+}
+
+.bottom .right a {
+    display: inline-block;
+    margin-left: 15px;
+}
